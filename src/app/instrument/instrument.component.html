@@ -1,0 +1,23 @@
+<div class="container my-4">
+	<h3 class="mb-3">Hangszer hozzáadása</h3>
+	<form class="row g-3" (submit)="addInstrument(name.value, type.value, sku.value, price.value, category.value); $event.preventDefault();">
+		<div class="col-12">
+			<input #name class="form-control" placeholder="Név (pl. Gitár)" required />
+		</div>
+		<div class="col-md-6">
+			<input #type class="form-control" placeholder="Típus (pl. Húros)" />
+		</div>
+		<div class="col-md-6">
+			<input #sku class="form-control" placeholder="Cikkszám (pl. 12345)" />
+		</div>
+		<div class="col-md-6">
+			<input #price class="form-control" type="number" step="0.01" placeholder="Ár (pl. 199.99)" />
+		</div>
+		<div class="col-md-6">
+			<input #category class="form-control" placeholder="Kategória (pl. Hangszer)" />
+		</div>
+		<div class="col-12">
+			<button class="btn btn-primary">Hozzáad</button>
+		</div>
+	</form>
+</div>
